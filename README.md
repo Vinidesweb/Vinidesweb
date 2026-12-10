@@ -24,7 +24,7 @@ Me chamo Vinícius Brust e atualmente curso Engenharia de Software na Universida
 
 <h3 align="left">GitHub Stats</h3>
 
-<a href="https://www.githubstats.tech"><img alt="Vinidesweb's GitHub Stats" src="https://www.githubstats.tech/api/card?username=Vinidesweb&theme=cyberpunk-2077&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" /></a>
+[![Vinidesweb's GitHub Stats](https://www.githubstats.tech/api/card?username=Vinidesweb&theme=cyberpunk-2077&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
 
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vinidesweb/Vinidesweb/output/github-contribution-grid-snake-dark.svg">

@@ -10,21 +10,22 @@ Me chamo Vinícius Brust e atualmente curso Engenharia de Software na Universida
  
 #
 
-<h3 align="left">Conecte comigo!</h3>
+<h3 align="left">Conecte-se comigo!</h3>
 
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:viniciusbrust@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/viniciusbrust)
+[![E-mail](https://img.shields.io/badge/-Email-red?style=flat-square&logo=microsoft-outlook&logoColor=white&link=)](mailto:viniciusbrust@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=)](https://www.linkedin.com/in/viniciusbrust)
 
+#
 
-<h3 align="left">My Stack</h3>
+<h3 align="left">Stacks</h3>
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,py,ts,aws,bootstrap,figma,git,github,jquery,mysql,nodejs,npm,php,postman,react,vercel,vscode&perline=5)](https://skillicons.dev)
-<br/>
-<br/>
+
+#
 
 <h3 align="left">GitHub Stats</h3>
 
-[![Vinidesweb's GitHub Stats](https://www.githubstats.tech/api/card?username=Vinidesweb&theme=cyberpunk-2077&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
+[![Vinidesweb's GitHub Stats](https://www.githubstats.tech/api/card?username=Vinidesweb&theme=github-dark&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
 
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vinidesweb/Vinidesweb/output/github-contribution-grid-snake-dark.svg">
